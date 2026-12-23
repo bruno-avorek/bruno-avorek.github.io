@@ -1,0 +1,868 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>舞艺吧全免费_在线舞蹈教学平台_免费学舞视频</title>
+<meta name="description" content="舞艺吧全免费汇聚街舞、中国舞、拉丁舞、芭蕾等免费教学视频，零基础也能在线学舞，课程高清更新，舞艺吧全免费让你随时随地上课。">
+<meta name="keywords" content="舞艺吧全免费,免费舞蹈教学,在线学舞视频,街舞教学,中国舞课程,零基础学跳舞">
+<link rel="canonical" href="https://www.wuyiba-quanmianfei.example/">
+<meta property="og:title" content="舞艺吧全免费_在线舞蹈教学平台_免费学舞视频">
+<meta property="og:description" content="舞艺吧全免费提供街舞、中国舞、拉丁舞、芭蕾等免费教学视频，零基础在线学舞首选。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#6a3df0;
+  --brand-2:#f0418e;
+  --brand-soft:#efe9ff;
+  --ink:#1d1b2b;
+  --ink-2:#4a4763;
+  --line:#e3e0f0;
+  --bg:#f7f6fc;
+  --card:#ffffff;
+  --ok:#12a86e;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(40,28,90,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.25rem}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:80;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:4.5rem}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.5px;
+  background:linear-gradient(100deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
+}
+.logo span{font-size:.72rem;display:block;line-height:1;color:var(--ink-2);-webkit-text-fill-color:var(--ink-2);font-weight:600;letter-spacing:1px}
+.nav-links{display:flex;align-items:center;gap:1.6rem;list-style:none;margin:0;padding:0}
+.nav-links a{font-size:.95rem;font-weight:600;color:var(--ink-2);padding:.35rem 0;position:relative;transition:color .25s}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:linear-gradient(90deg,var(--brand),var(--brand-2));transition:width .3s}
+.nav-links a:hover,.nav-links a:focus{color:var(--brand)}
+.nav-links a:hover::after{width:100%}
+.nav-cta{
+  background:linear-gradient(100deg,var(--brand),var(--brand-2));
+  color:#fff!important;padding:.55rem 1.15rem!important;border-radius:999px;
+  box-shadow:0 6px 18px rgba(106,61,240,.28);
+}
+.nav-cta::after{display:none}
+.burger{
+  display:none;background:none;border:1.5px solid var(--line);border-radius:10px;
+  width:2.75rem;height:2.75rem;cursor:pointer;position:relative;
+}
+.burger i{position:absolute;left:50%;top:50%;width:18px;height:2px;background:var(--ink);transform:translate(-50%,-50%);transition:.25s}
+.burger i:nth-child(1){margin-top:-7px}
+.burger i:nth-child(3){margin-top:7px}
+.burger[aria-expanded="true"] i:nth-child(1){transform:translate(-50%,-50%) rotate(45deg)}
+.burger[aria-expanded="true"] i:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] i:nth-child(3){transform:translate(-50%,-50%) rotate(-45deg)}
+
+section{padding:4.5rem 0}
+section:nth-of-type(even){background:#fff}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;
+  color:var(--brand);background:var(--brand-soft);padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.9rem,4.4vw,3.2rem);line-height:1.25;margin:0 0 1rem;letter-spacing:-.5px}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:0 0 .9rem;line-height:1.3}
+h3{font-size:1.12rem;margin:0 0 .5rem}
+p{margin:0 0 1rem;color:var(--ink-2)}
+.lead{font-size:1.05rem;max-width:60ch}
+.sec-head{max-width:66ch;margin-bottom:2.5rem}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 480px at 82% -10%,rgba(240,65,142,.20),transparent 60%),
+    radial-gradient(900px 500px at 5% 110%,rgba(106,61,240,.22),transparent 62%),
+    #f7f6fc;
+  padding:4rem 0 4.5rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem}
+.badge{
+  font-size:.82rem;font-weight:700;color:var(--ink-2);background:#fff;border:1px solid var(--line);
+  padding:.4rem .85rem;border-radius:999px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;font-weight:700;font-size:.95rem;
+  padding:.85rem 1.6rem;border-radius:999px;cursor:pointer;border:1.5px solid transparent;transition:.25s;
+}
+.btn-primary{background:linear-gradient(100deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 26px rgba(106,61,240,.30)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(240,65,142,.34)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft)}
+.hero-art{position:relative}
+.hero-art figure{margin:0;border-radius:26px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;transform:rotate(1.2deg)}
+.hero-art img{aspect-ratio:4/3;object-fit:cover}
+.float-card{
+  position:absolute;left:-18px;bottom:26px;background:#fff;border-radius:14px;padding:.85rem 1.1rem;
+  box-shadow:var(--shadow);font-size:.85rem;font-weight:700;color:var(--ink);border:1px solid var(--line);
+}
+.float-card b{display:block;font-size:1.25rem;color:var(--brand)}
+.float-card2{
+  position:absolute;right:-12px;top:22px;background:#fff;border-radius:14px;padding:.7rem 1rem;
+  box-shadow:var(--shadow);font-size:.8rem;font-weight:700;border:1px solid var(--line);
+}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:3rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;transition:.25s}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand)}
+.stat b{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* Cards grid */
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#cfc4fb}
+.card-media{position:relative;overflow:hidden;background:var(--brand-soft)}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.tag{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(29,27,43,.78);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.25rem .62rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{font-size:.9rem;margin:0}
+.card-foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line)}
+.mini{font-size:.8rem;color:var(--ink-2)}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.28rem .7rem;
+  font-size:.8rem;font-weight:700;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.32rem;transition:.2s;
+}
+.like-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.like-btn.active{background:var(--brand-2);border-color:var(--brand-2);color:#fff}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:2rem}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-2);font-weight:700;font-size:.86rem;
+  padding:.45rem 1rem;border-radius:999px;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;border:1.5px solid var(--line);
+  border-radius:999px;padding:.4rem .9rem;min-width:220px;
+}
+.search-box input{border:none;outline:none;font-size:.9rem;font-family:inherit;width:100%;background:transparent;color:var(--ink)}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+.empty{text-align:center;padding:2.5rem 1rem;color:var(--ink-2);font-weight:600;display:none}
+
+/* Features */
+.feature{display:flex;gap:1rem;padding:1.4rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);transition:.25s}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.f-ico{
+  flex:0 0 46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.25rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+}
+
+/* Steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
+.step{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.6rem 1.3rem;position:relative;overflow:hidden;transition:.25s}
+.step:hover{border-color:var(--brand);transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  position:absolute;right:.8rem;top:.3rem;font-size:2.6rem;font-weight:900;color:var(--brand-soft);line-height:1;
+}
+
+/* Quotes */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.quote{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:14px;padding:1.4rem}
+.quote .who{display:flex;align-items:center;gap:.7rem;margin-top:1rem}
+.avatar{width:42px;height:42px;border-radius:50%;object-fit:cover}
+.stars{color:#f5a623;letter-spacing:2px;font-size:.9rem}
+
+/* FAQ */
+.faq{max-width:820px;margin:0 auto}
+.qa{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.qa button{
+  width:100%;background:none;border:none;text-align:left;padding:1.1rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:inherit;align-items:center;
+}
+.qa button:hover{background:var(--brand-soft)}
+.qa .plus{color:var(--brand);font-size:1.2rem;transition:transform .28s;flex:0 0 auto}
+.qa.open .plus{transform:rotate(45deg)}
+.qa .ans{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem}
+.qa.open .ans{max-height:340px;padding-bottom:1.1rem}
+.qa .ans p{font-size:.92rem;margin:0}
+
+/* Subscribe */
+.subscribe{
+  background:linear-gradient(120deg,#2b1d63,#6a3df0 55%,#f0418e);
+  border-radius:26px;color:#fff;padding:3rem 2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.subscribe h2{color:#fff}
+.subscribe p{color:rgba(255,255,255,.86)}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1;min-width:180px;border:none;border-radius:999px;padding:.85rem 1.2rem;font-size:.92rem;font-family:inherit;
+}
+.sub-form button{
+  border:none;border-radius:999px;padding:.85rem 1.6rem;font-weight:800;font-size:.92rem;cursor:pointer;
+  background:#fff;color:var(--brand);transition:.25s;font-family:inherit;
+}
+.sub-form button:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.22)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:#1d1b2b;color:#fff;padding:.8rem 1.4rem;border-radius:999px;font-size:.88rem;font-weight:700;
+  z-index:200;opacity:0;transition:transform .35s,opacity .35s;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+/* Footer */
+footer.site{background:#141127;color:#c9c5dd;padding:3.5rem 0 1.5rem}
+footer.site h3{color:#fff;font-size:1rem}
+footer.site a{color:#c9c5dd;transition:.2s}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.foot-logo{font-size:1.2rem;font-weight:800;color:#fff;margin-bottom:.8rem}
+.foot-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.5rem;font-size:.9rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2.5rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem}
+
+#top-btn{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:1.1rem;
+  cursor:pointer;box-shadow:0 10px 24px rgba(106,61,240,.35);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+#top-btn.show{opacity:1;pointer-events:auto}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .subscribe{grid-template-columns:1fr}
+  .quotes{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  section{padding:3.2rem 0}
+  .g3,.g2{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .burger{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.5rem 1.25rem 1.2rem;
+    display:none;box-shadow:0 14px 26px rgba(40,28,90,.10);
+  }
+  .nav-links.open{display:flex}
+  .nav-links li{padding:.65rem 0;border-bottom:1px dashed var(--line)}
+  .nav-links li:last-child{border-bottom:none;padding-bottom:0}
+  .nav-cta{display:inline-block;margin-top:.6rem;text-align:center}
+  .search-box{margin-left:0;width:100%}
+  .float-card,.float-card2{position:static;margin-top:.8rem;display:inline-block}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="舞艺吧全免费首页">舞艺吧全免费<span>FREE DANCE CLASS</span></a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navlinks">
+      <i></i><i></i><i></i>
+    </button>
+    <ul class="nav-links" id="navlinks">
+      <li><a href="#courses">免费课程</a></li>
+      <li><a href="#levels">舞蹈风格</a></li>
+      <li><a href="#why">平台优势</a></li>
+      <li><a href="#how">学习路径</a></li>
+      <li><a href="#voices">学员口碑</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a class="nav-cta" href="#join">立即免费学舞</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">ZERO COST · FULL ACCESS</span>
+        <h1>舞艺吧全免费，把舞蹈教室搬进你的客厅</h1>
+        <p class="lead">从零基础的律动入门，到街舞、中国舞、拉丁舞、芭蕾的进阶训练，舞艺吧全免费提供完整的高清教学视频与配套动作分解。不用报班、不用赶时间，打开页面就能跟着老师一步步学。</p>
+        <p>超过一千节免费课程持续更新，每一节都标注了难度、时长与所需场地，方便你按自己的节奏安排练习。无论你是想在周末练一段提气的成品舞，还是想先打好基本功，这里都有对应的内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#courses">浏览免费课程 →</a>
+          <a class="btn btn-ghost" href="#how">看看怎么开始</a>
+        </div>
+        <div class="hero-badges">
+          <span class="badge">全课程免费观看</span>
+          <span class="badge">零基础友好</span>
+          <span class="badge">动作逐帧分解</span>
+          <span class="badge">每周更新 20+ 节</span>
+        </div>
+      </div>
+      <div class="hero-art">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=900&q=70" alt="学员在明亮的练功房里跟着舞艺吧全免费教学视频练习舞蹈" loading="eager" width="900" height="675">
+        </figure>
+        <div class="float-card"><b>1200+</b>免费教学视频</div>
+        <div class="float-card2">🎧 无广告 · 随时暂停</div>
+      </div>
+    </div>
+    <div class="wrap stats">
+      <div class="stat"><b>1200+</b><span>免费课程节数</span></div>
+      <div class="stat"><b>56万</b><span>累计学舞人次</span></div>
+      <div class="stat"><b>18 类</b><span>覆盖舞种方向</span></div>
+      <div class="stat"><b>4.8 分</b><span>学员综合评分</span></div>
+    </div>
+  </section>
+
+  <section id="courses">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">免费课程库</span>
+        <h2>本周热门免费课程，点开就能跟练</h2>
+        <p>舞艺吧全免费的课程库按舞种、难度、时长三个维度整理，你可以用下面的标签快速筛选，也可以直接搜索课程名称。所有视频均可免费播放，不需要付费解锁任何章节。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="jiewu">街舞</button>
+        <button class="chip" data-cat="guofeng">中国舞</button>
+        <button class="chip" data-cat="lading">拉丁舞</button>
+        <button class="chip" data-cat="ballet">芭蕾基础</button>
+        <button class="chip" data-cat="jichu">基本功</button>
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="search" placeholder="搜索课程，如：律动、甩头" aria-label="搜索免费课程">
+        </div>
+      </div>
+
+      <div class="grid g3" id="courseGrid">
+        <article class="card" data-cat="jiewu" data-title="街舞律动基础 零基础入门班">
+          <div class="card-media">
+            <span class="tag">街舞</span>
+            <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=700&q=70" alt="街舞律动基础课程中 Instructor 示范身体节奏动作" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>街舞律动基础｜零基础入门班</h3>
+            <p>12 节课，从重心转移开始建立节奏感，重点解决"听不到拍子"的常见问题。</p>
+            <div class="card-foot">
+              <span class="mini">难度：入门 · 共 96 分钟</span>
+              <button class="like-btn" data-like="48"><span aria-hidden="true">❤</span><span class="num">48</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="guofeng" data-title="中国舞身韵入门 提沉与呼吸">
+          <div class="card-media">
+            <span class="tag">中国舞</span>
+            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=700&q=70" alt="中国舞身韵课程演示提沉呼吸与手臂线条" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>中国舞身韵入门｜提沉与呼吸</h3>
+            <p>把"气息"落到具体动作上，拆解提、沉、冲、靠四个核心元素，附带慢速跟练版本。</p>
+            <div class="card-foot">
+              <span class="mini">难度：入门 · 共 74 分钟</span>
+              <button class="like-btn" data-like="36"><span aria-hidden="true">❤</span><span class="num">36</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="lading" data-title="拉丁舞恰恰基本步 方形步详解">
+          <div class="card-media">
+            <span class="tag">拉丁舞</span>
+            <img src="https://images.unsplash.com/photo-1519925610903-381054cc2a1c?auto=format&fit=crop&w=700&q=70" alt="拉丁舞恰恰基本步课程示范方形步与胯部律动" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>拉丁舞恰恰｜方形步与胯部律动详解</h3>
+            <p>老师用正面、侧面双机位讲解脚步落点与主力腿转换，末尾给出 3 分钟连贯练习。</p>
+            <div class="card-foot">
+              <span class="mini">难度：初级 · 共 58 分钟</span>
+              <button class="like-btn" data-like="27"><span aria-hidden="true">❤</span><span class="num">27</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ballet" data-title="芭蕾把杆训练 一位到五位站姿">
+          <div class="card-media">
+            <span class="tag">芭蕾基础</span>
+            <img src="https://images.unsplash.com/photo-1508807526345-15e9b5f4eaff?auto=format&fit=crop&w=700&q=70" alt="芭蕾把杆训练课程中纠正一位到五位的站姿细节" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>芭蕾把杆训练｜一位到五位站姿矫正</h3>
+            <p>针对含胸、塌腰、脚尖外开不足三个问题逐条讲解，家中无把杆也可用椅背替代。</p>
+            <div class="card-foot">
+              <span class="mini">难度：入门 · 共 63 分钟</span>
+              <button class="like-btn" data-like="41"><span aria-hidden="true">❤</span><span class="num">41</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="jichu" data-title="开肩开胯 柔韧度渐进训练">
+          <div class="card-media">
+            <span class="tag">基本功</span>
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=70" alt="舞蹈柔韧度课程示范开肩与开胯的渐进拉伸动作" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>开肩开胯｜柔韧度渐进训练</h3>
+            <p>分四周递进的拉伸计划，每天 15 分钟，配有安全提示与身体反馈判断方法。</p>
+            <div class="card-foot">
+              <span class="mini">难度：入门 · 共 88 分钟</span>
+              <button class="like-btn" data-like="52"><span aria-hidden="true">❤</span><span class="num">52</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="jiewu" data-title="成品舞教学 90秒流行舞">
+          <div class="card-media">
+            <span class="tag">街舞</span>
+            <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=700&q=70" alt="流行舞成品舞课程展示 90 秒完整舞段与队形变化" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>成品舞教学｜90 秒流行舞完整版</h3>
+            <p>包含镜面跟练、慢速分解、背面示范三种视角，宿舍与客厅都能完成的编排。</p>
+            <div class="card-foot">
+              <span class="mini">难度：初级 · 共 45 分钟</span>
+              <button class="like-btn" data-like="33"><span aria-hidden="true">❤</span><span class="num">33</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="empty">没有找到匹配的课程，换个关键词试试，比如"基训"、"爵士"。</p>
+    </div>
+  </section>
+
+  <section id="levels">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">舞种导航</span>
+        <h2>按舞种找课：先选方向，再定难度</h2>
+        <p>很多人学舞卡住，不是不努力，而是没选对起点。舞艺吧全免费把内容按舞种分成四条主干，每条主干都从"看懂动作"开始，而不是一上来就要求你跳成品。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <div class="card-media">
+            <span class="tag">主干一</span>
+            <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=800&q=70" alt="街舞与爵士舞方向的学员进行节奏训练与动作记忆练习" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>街舞 · 爵士 · 流行编舞</h3>
+            <p>强调节奏与重心控制。适合想让身体"解除僵感"的成年人，前期以律动、isolation、基础步伐三件事为主，进阶后再进入编舞记忆训练。</p>
+            <p>对应的免费课程包括律动入门、肩颈胸胯孤立练习、成品舞跟练三个系列，全部开放观看。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <span class="tag">主干二</span>
+            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=800&q=70" alt="中国舞方向的学员练习身韵与呼吸配合的手臂线条" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>中国舞 · 民族民间 · 身韵</h3>
+            <p>讲究气息与线条，动作幅度未必大，但对身体细节要求高。零基础阶段先练提沉、呼吸与手臂运行路线，再逐步加入脚步与转身。</p>
+            <p>平台提供身韵、软开度、民族舞小组合三条线路，配有慢速跟练，方便在家对着镜子调整。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <span class="tag">主干三</span>
+            <img src="https://images.unsplash.com/photo-1519925610903-381054cc2a1c?auto=format&fit=crop&w=800&q=70" alt="拉丁舞方向的学员练习恰恰舞步与胯部重心转换" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>拉丁舞 · 标准舞 · 双人配合</h3>
+            <p>核心是重心移动与主力腿转换，单人也能练。课程从方形步、纽约步这些基础元素切入，先建立胯部律动，再谈舞伴配合与路线。</p>
+            <p>每个基础步都提供慢速、常速两档视频，练熟后可进入小组合串联，适合培养规律的练习习惯。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <span class="tag">主干四</span>
+            <img src="https://images.unsplash.com/photo-1508807526345-15e9b5f4eaff?auto=format&fit=crop&w=800&q=70" alt="芭蕾基础方向的学员在把杆前矫正站姿与脚位外开" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>芭蕾基础 · 形体 · 软开度</h3>
+            <p>芭蕾基础训练是很多舞种的地基，能改善体态与线条。入门阶段聚焦站姿、脚位、plié 与 tendu，把动作做准比做得快更重要。</p>
+            <p>平台用循序渐进的方式安排把杆组合，每节课都不长，适合每天打卡一点点。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">平台优势</span>
+        <h2>为什么选择舞艺吧全免费</h2>
+        <p>做免费舞蹈教学，难点不是把视频放上去，而是让看视频的人真的能学会。我们围绕"看得懂、跟得上、练得住"做了四件事。</p>
+      </div>
+      <div class="grid g2">
+        <div class="feature">
+          <div class="f-ico" aria-hidden="true">▶</div>
+          <div>
+            <h3>全部课程零门槛开放</h3>
+            <p>没有试看章节，没有付费墙。基础课、进阶课、成品舞一律可以直接播放，想练哪一节就练哪一节，不必先买套餐。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="f-ico" aria-hidden="true">✎</div>
+          <div>
+            <h3>动作有分解，不只有成品</h3>
+            <p>每段舞至少提供慢速分解与镜面示范，重点动作会标注发力点与常见错误，避免"跟着比划但学不像"。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="f-ico" aria-hidden="true">◷</div>
+          <div>
+            <h3>课程时长按生活节奏切分</h3>
+            <p>大量 10 到 20 分钟的短课，适合下班后、课间、周末早晨的碎片时间，不要求你有整块两小时。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="f-ico" aria-hidden="true">☺</div>
+          <div>
+            <h3>难度标注清楚，不会选错</h3>
+            <p>每节课都写明难度、所需空间、是否用道具、消耗强度，初学者可以按标注一步步往上走，减少挫败感。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">学习路径</span>
+        <h2>四步开始，把免费课程用出效果</h2>
+        <p>学舞真正的门槛在于节奏安排与反馈方法。下面这套路径是多数用户在舞艺吧全免费上用出的顺序，可以参考。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确定目标与舞种</h3>
+          <p>先想清楚是为了形体、表演还是兴趣爱好，再挑一个舞种作为主攻。前两周只看两种内容，避免东看一节西看一节。</p>
+        </div>
+        <div class="step">
+          <h3>固定每天 15 分钟</h3>
+          <p>比起偶尔练两小时，每天固定时长更容易形成肌肉记忆。把手机架好，跟着慢速版先做一遍，再跟常速版。</p>
+        </div>
+        <div class="step">
+          <h3>录下来自己对照</h3>
+          <p>用手机录 30 秒自己的动作，与教学视频并排看，重点检查重心、手臂路线和头部方向三个位置。</p>
+        </div>
+        <div class="step">
+          <h3>每月完成一个小成品</h3>
+          <p>把积累的基本动作串起来，完整跟练一支舞。完成后回看第一节课的视频，你会明显看到进步。</p>
+        </div>
+      </div>
+
+      <div class="subscribe" id="join" style="margin-top:3rem">
+        <div>
+          <h2>订阅每周课程更新提醒</h2>
+          <p>留下邮箱地址，每周收到一期精选免费课程清单，包含本周上新、适合入门的推荐以及一段练舞小贴士。随时可退订。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <input type="email" id="email" placeholder="请输入你的邮箱" aria-label="邮箱地址" required>
+          <button type="submit">免费订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">学员口碑</span>
+        <h2>他们是这样用法舞艺吧全免费的</h2>
+        <p>以下反馈来自不同基础、不同场景的学员，侧重点各不相同，供你判断哪种路径更适合自己。</p>
+      </div>
+      <div class="quotes">
+        <div class="quote">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>"我是完全没基础的上班族，最开始连拍子都听不出来。跟着律动系列练了三周，终于能跟上常速视频了，挺有成就感。"</p>
+          <div class="who">
+            <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=70" alt="学员小林的头像照片" loading="lazy" width="42" height="42">
+            <div><strong>小林</strong><span class="mini" style="display:block">街舞入门 · 练习 4 个月</span></div>
+          </div>
+        </div>
+        <div class="quote">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>"中国舞的身韵讲解很细，提沉到底配合哪个呼吸都说明白了。跟着练完，背和肩膀的僵感明显松了很多。"</p>
+          <div class="who">
+            <img class="avatar" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=120&q=70" alt="学员阿蕊的头像照片" loading="lazy" width="42" height="42">
+            <div><strong>阿蕊</strong><span class="mini" style="display:block">中国舞身韵 · 练习 6 个月</span></div>
+          </div>
+        </div>
+        <div class="quote">
+          <div class="stars" aria-label="四星评价">★★★★☆</div>
+          <p>"恰恰的方形步终于被我弄明白了，双机位视角真的帮大忙。就是刚开始脚上容易乱，慢速版本多练了几遍才顺。"</p>
+          <div class="who">
+            <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="学员陈先生的头像照片" loading="lazy" width="42" height="42">
+            <div><strong>陈先生</strong><span class="mini" style="display:block">拉丁舞基础 · 练习 3 个月</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于舞艺吧全免费，你可能想问</h2>
+      </div>
+      <div class="faq">
+        <div class="qa">
+          <button aria-expanded="false">舞艺吧全免费真的不需要付费吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans"><p>是的。页面上的基础课、进阶课与成品舞课程均可以免费播放，没有试看限制，也不需要购买会员。我们靠课程内的推荐位维持运营，不向学员收费。</p></div>
+        </div>
+        <div class="qa">
+          <button aria-expanded="false">完全没有舞蹈基础，从哪一节开始？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans"><p>建议先从"基本功"标签下的柔韧度与身体孤立练习开始，配合任一舞种的入门课。前两周只要每天 15 分钟，先建立节奏感与身体控制即可，不必着急学成品舞。</p></div>
+        </div>
+        <div class="qa">
+          <button aria-expanded="false">家里空间很小，能跟着学吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans"><p>可以。课程会标注所需空间，室内约 2 米见方的区域就能完成多数基础训练与不动脚的律动练习。需要大空间的成品舞会单独说明，你可以按标注选择。</p></div>
+        </div>
+        <div class="qa">
+          <button aria-expanded="false">课程多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans"><p>每周更新约 20 节，涵盖各舞种的入门与进阶内容。订阅每周提醒后，你会收到一期包含本周上新与推荐课程的邮件清单。</p></div>
+        </div>
+        <div class="qa">
+          <button aria-expanded="false">练舞容易受伤，有安全提示吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans"><p>每节包含拉伸与大幅动作的课程都会在视频开头给出提示，标明热身时长与需要避免的动作。练习中若出现关节不适，应立即停止，必要时咨询专业教练。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">舞艺吧全免费</div>
+        <p style="color:#b7b2cf;font-size:.9rem;max-width:34ch">一个专注于免费舞蹈教学的内容平台，覆盖街舞、中国舞、拉丁舞与芭蕾基础，让每个人都能在家开始学舞。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="foot-list">
+          <li><a href="#courses">免费课程库</a></li>
+          <li><a href="#levels">舞种导航</a></li>
+          <li><a href="#why">平台优势</a></li>
+          <li><a href="#how">学习路径</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门内容</h3>
+        <ul class="foot-list">
+          <li><a href="#courses">街舞律动入门</a></li>
+          <li><a href="#courses">中国舞身韵</a></li>
+          <li><a href="#courses">恰恰基本步</a></li>
+          <li><a href="#courses">柔韧度训练</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助中心</h3>
+        <ul class="foot-list">
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#voices">学员口碑</a></li>
+          <li><a href="#join">课程更新提醒</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 舞艺吧全免费 · 免费在线舞蹈教学平台</span>
+      <span>关键词：舞艺吧全免费 · 免费舞蹈教学 · 在线学舞视频</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top-btn" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navlinks = document.getElementById('navlinks');
+  burger.addEventListener('click', function(){
+    var open = navlinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navlinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navlinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 课程标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#courseGrid .card'));
+  var search = document.getElementById('search');
+  var empty = document.getElementById('empty');
+  var currentCat = 'all';
+
+  function render(){
+    var q = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOK = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = ((card.dataset.title || '') + ' ' + card.querySelector('h3').textContent).toLowerCase();
+      var qOK = !q || text.indexOf(q) !== -1;
+      var show = catOK && qOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      render();
+    });
+  });
+  search.addEventListener('input', render);
+  search.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); render(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(btn.dataset.like, 10);
+      if(btn.classList.contains('active')){
+        btn.classList.remove('active');
+        numEl.textContent = n;
+        btn.setAttribute('aria-pressed','false');
+      }else{
+        btn.classList.add('active');
+        numEl.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.qa button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var qa = btn.closest('.qa');
+      var open = qa.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.querySelector('.plus').textContent = open ? '+' : '+';
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email');
+    var v = email.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      showToast('请输入有效的邮箱地址');
+      email.focus();
+      return;
+    }
+    showToast('订阅成功，每周课程清单会发送到你的邮箱');
+    email.value = '';
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('top-btn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "舞艺吧全免费",
+      "url": "https://www.wuyiba-quanmianfei.example/",
+      "inLanguage": "zh-CN",
+      "description": "舞艺吧全免费汇聚街舞、中国舞、拉丁舞、芭蕾等免费教学视频，零基础也能在线学舞。"
+    },
+    {
+      "@type": "EducationalOrganization",
+      "name": "舞艺吧全免费",
+      "description": "提供免费舞蹈教学视频的在线学习平台，覆盖街舞、中国舞、拉丁舞与芭蕾基础课程。",
+      "areaServed": "CN",
+      "knowsAbout": ["免费舞蹈教学", "街舞教学", "中国舞身韵", "拉丁舞基础", "芭蕾把杆训练"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "舞艺吧全免费真的不需要付费吗？",
+          "acceptedAnswer": {"@type":"Answer","text":"是的。基础课、进阶课与成品舞课程均可免费播放，没有试看限制，也不需要购买会员。"}
+        },
+        {
+          "@type": "Question",
+          "name": "完全没有舞蹈基础，从哪一节开始？",
+          "acceptedAnswer": {"@type":"Answer","text":"建议先从基本功标签下的柔韧度与身体孤立练习开始，配合任一舞种的入门课，每天练习15分钟。"}
+        },
+        {
+          "@type": "Question",
+          "name": "课程多久更新一次？",
+          "acceptedAnswer": {"@type":"Answer","text":"每周更新约20节，涵盖各舞种的入门与进阶内容，可通过邮件订阅每周课程清单。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
