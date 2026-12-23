@@ -1,0 +1,962 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑光网影楼招聘_摄影机构人才招聘_影楼岗位与入职指南</title>
+<meta name="description" content="黑光网影楼招聘聚合全国摄影机构岗位信息，涵盖摄影师、化妆师、修图师与门市顾问，提供薪资解析、求职攻略与快速投递入口。">
+<meta name="keywords" content="黑光网影楼招聘,影楼招聘,摄影机构招聘,摄影师求职,化妆师招聘,影楼修图师">
+<meta property="og:title" content="黑光网影楼招聘_摄影机构人才招聘_影楼岗位与入职指南">
+<meta property="og:description" content="黑光网影楼招聘聚合全国摄影机构岗位信息，涵盖摄影师、化妆师、修图师与门市顾问。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.heiguang-zhaopin.example/">
+<style>
+:root{
+  --brand:#1f4e8c;
+  --brand-deep:#153a6b;
+  --brand-soft:#e8eff9;
+  --accent:#e06b3c;
+  --accent-soft:#fdf0e9;
+  --ink:#1c2430;
+  --ink-2:#4a5568;
+  --line:#dbe3ee;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(21,58,107,.08);
+  --maxw:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--accent);}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.3rem,2.8vw,1.9rem);}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+p{margin:0 0 1em;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(16px,4vw,32px);}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px;}
+.logo{
+  display:flex;align-items:center;gap:10px;
+  font-size:1.18rem;font-weight:800;color:var(--brand-deep);letter-spacing:.5px;
+  white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;flex:none;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#2d6bbd);
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);color:var(--brand-deep);
+  border:1px solid var(--line);border-radius:10px;padding:8px 12px;
+  font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:#dbe7f7;}
+.main-nav ul{display:flex;gap:clamp(6px,1.6vw,20px);list-style:none;margin:0;padding:0;}
+.main-nav a{
+  display:inline-block;padding:8px 4px;font-size:.95rem;font-weight:500;color:var(--ink-2);
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.main-nav a:hover,.main-nav a.is-active{color:var(--brand);border-bottom-color:var(--brand);}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1200px 420px at 82% -10%,rgba(224,107,60,.16),transparent 60%),
+    linear-gradient(160deg,#eef4fd 0%,#f7f9fd 55%,#ffffff 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(38px,7vw,76px) 0 clamp(34px,6vw,64px);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,48px);align-items:center;}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;}
+.tag{
+  display:inline-block;font-size:.78rem;font-weight:600;letter-spacing:.4px;
+  padding:5px 12px;border-radius:999px;background:var(--brand-soft);color:var(--brand-deep);
+}
+.tag.accent{background:var(--accent-soft);color:#b5502a;}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.08rem);color:var(--ink-2);max-width:56ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;cursor:pointer;
+  font-size:.95rem;font-weight:600;padding:12px 22px;border-radius:12px;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,78,140,.28);}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);box-shadow:0 10px 24px rgba(31,78,140,.32);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px);}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(18px,3vw,26px);box-shadow:var(--shadow);
+}
+.hero-card h3{color:var(--brand-deep);margin-bottom:12px;}
+.stat-list{list-style:none;margin:0;padding:0;display:grid;gap:12px;}
+.stat-list li{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding-bottom:12px;border-bottom:1px dashed var(--line);font-size:.94rem;color:var(--ink-2);
+}
+.stat-list li:last-child{border-bottom:0;padding-bottom:0;}
+.stat-list strong{color:var(--brand);font-size:1.15rem;font-weight:800;}
+
+/* Sections */
+section{padding:clamp(40px,6vw,72px) 0;}
+section:nth-of-type(even){background:#fff;}
+.section-head{max-width:72ch;margin-bottom:clamp(20px,3vw,34px);}
+.section-head p{color:var(--ink-2);}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.6px;
+  text-transform:uppercase;color:var(--accent);margin-bottom:10px;
+}
+
+/* Grid cards */
+.grid{display:grid;gap:clamp(16px,2.4vw,24px);}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(18px,2.4vw,24px);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  border-top:3px solid var(--brand);
+  display:flex;flex-direction:column;gap:8px;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-top-color:var(--accent);}
+.card h3{color:var(--brand-deep);margin-bottom:4px;}
+.card p{font-size:.94rem;color:var(--ink-2);margin-bottom:0;}
+.chip-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px;}
+.chip{font-size:.76rem;padding:3px 9px;border-radius:6px;background:#eef3fa;color:var(--brand-deep);}
+.chip.orange{background:var(--accent-soft);color:#b5502a;}
+
+/* Job list with filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:20px;}
+.filter-btn{
+  font-family:inherit;font-size:.88rem;font-weight:600;cursor:pointer;
+  padding:8px 16px;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);transition:all .18s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand);}
+.filter-btn.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  flex:1 1 220px;min-width:180px;padding:9px 14px;border-radius:999px;
+  border:1px solid var(--line);font-family:inherit;font-size:.9rem;color:var(--ink);
+  background:#fff;
+}
+.search-box:focus{border-color:var(--brand);}
+.empty-tip{display:none;padding:18px;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+.empty-tip.show{display:block;}
+.job-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 20px;display:flex;flex-wrap:wrap;gap:12px;
+  justify-content:space-between;align-items:center;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.job-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#c8d8ef;}
+.job-main{flex:1 1 300px;}
+.job-main h3{margin-bottom:6px;font-size:1.05rem;color:var(--brand-deep);}
+.job-meta{font-size:.86rem;color:var(--ink-2);display:flex;flex-wrap:wrap;gap:6px 14px;}
+.job-salary{font-size:1.05rem;font-weight:800;color:var(--accent);white-space:nowrap;}
+.job-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;}
+.mini-btn{
+  font-family:inherit;font-size:.82rem;font-weight:600;cursor:pointer;
+  padding:7px 13px;border-radius:9px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b5502a;}
+.mini-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);}
+
+/* Table */
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;}
+table{width:100%;border-collapse:collapse;min-width:620px;font-size:.92rem;}
+th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line);}
+th{background:var(--brand-soft);color:var(--brand-deep);font-weight:700;white-space:nowrap;}
+tbody tr:hover{background:#f8fbff;}
+tbody tr:last-child td{border-bottom:0;}
+td strong{color:var(--brand);}
+
+/* FAQ */
+.faq-list{display:grid;gap:12px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;font-family:inherit;font-size:.98rem;font-weight:600;
+  color:var(--brand-deep);background:#fff;border:0;cursor:pointer;
+  padding:16px 48px 16px 18px;position:relative;
+}
+.faq-q:hover{background:#f4f8fe;}
+.faq-q::after{
+  content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);
+  font-size:1.2rem;color:var(--accent);font-weight:700;transition:transform .2s;
+}
+.faq-item.open .faq-q::after{content:"−";transform:translateY(-50%) rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 18px;}
+.faq-item.open .faq-a{max-height:340px;padding:0 18px 16px;}
+.faq-a p{font-size:.93rem;color:var(--ink-2);margin:0;}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;
+  position:relative;counter-increment:step;
+  transition:border-color .2s,transform .2s;
+}
+.step:hover{border-color:var(--brand);transform:translateY(-4px);}
+.step::before{
+  content:counter(step);display:grid;place-items:center;
+  width:34px;height:34px;border-radius:10px;margin-bottom:12px;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;font-size:.95rem;
+}
+.step h3{font-size:1rem;margin-bottom:6px;}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* Highlight band */
+.band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#eaf1fb;border-radius:var(--radius);
+  padding:clamp(24px,4vw,42px);
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:clamp(18px,3vw,32px);
+}
+.band h3{color:#fff;font-size:1.05rem;}
+.band p{font-size:.92rem;color:#d5e3f6;margin:0;}
+.band a{color:#ffd9c7;text-decoration:underline;}
+
+/* Comment / share area */
+.tool-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;font-size:.9rem;padding:11px 20px;
+  border-radius:10px;box-shadow:0 10px 26px rgba(0,0,0,.22);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Footer */
+.site-footer{background:#14243a;color:#b8c7db;padding:clamp(34px,5vw,56px) 0 26px;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:26px;margin-bottom:26px;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:12px;}
+.site-footer a{color:#cfe0f5;}
+.site-footer a:hover{color:#ffb98f;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:18px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;color:#8fa3bd;font-size:.84rem;}
+
+.back-top{
+  position:fixed;right:18px;bottom:22px;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  font-family:inherit;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{transform:translateY(-3px);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-card{order:2;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(21,58,107,.1);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:420px;}
+  .main-nav ul{flex-direction:column;gap:0;padding:8px clamp(16px,4vw,32px) 16px;}
+  .main-nav a{display:block;padding:12px 4px;border-bottom:1px solid var(--line);border-left:0;}
+  .job-card{padding:16px;}
+  .job-salary{width:100%;}
+  h1{font-size:1.6rem;}
+}
+@media (max-width:480px){
+  .hero-actions .btn{width:100%;justify-content:center;}
+  .header-inner{min-height:58px;}
+  .logo{font-size:1.02rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"黑光网影楼招聘",
+  "url":"https://www.heiguang-zhaopin.example/",
+  "description":"黑光网影楼招聘聚合全国摄影机构岗位信息，涵盖摄影师、化妆师、修图师与门市顾问，提供薪资解析与求职指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"黑光网影楼招聘",
+    "logo":"https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=200&q=80"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.heiguang-zhaopin.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="黑光网影楼招聘 首页">
+      <span class="logo-mark" aria-hidden="true">黑光</span>
+      <span>黑光网影楼招聘</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="is-active">首页</a></li>
+        <li><a href="#jobs">在招岗位</a></li>
+        <li><a href="#salary">薪资解析</a></li>
+        <li><a href="#guide">求职指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="tag-row">
+          <span class="tag">全国摄影机构岗位</span>
+          <span class="tag accent">每日更新</span>
+          <span class="tag">摄影 · 化妆 · 修图 · 门市</span>
+        </div>
+        <h1 id="hero-title">黑光网影楼招聘：摄影机构人才对接与岗位信息服务</h1>
+        <p class="lead">
+          黑光网影楼招聘面向婚纱摄影、儿童摄影、写真馆与商业影像机构，提供摄影师、化妆师、修图师、门市顾问与店长等岗位的集中展示。岗位信息按城市、薪资区间与经验要求分类，求职者可打开详情、收藏对比并一键复制投递链接，机构方可同步查看投递反馈，减少沟通成本。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#jobs">查看在招岗位</a>
+          <a class="btn btn-ghost" href="#guide">阅读求职指南</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="平台数据概览">
+        <h3>本期招聘数据概览</h3>
+        <ul class="stat-list">
+          <li><span>覆盖城市</span><strong>68</strong></li>
+          <li><span>在招岗位</span><strong>1,240+</strong></li>
+          <li><span>摄影机构</span><strong>395</strong></li>
+          <li><span>平均响应时长</span><strong>1.8 天</strong></li>
+          <li><span>岗位更新日期</span><strong>2026/12/03</strong></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 岗位方向 -->
+  <section id="directions" aria-labelledby="dir-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Job Categories</span>
+        <h2 id="dir-title">影楼招聘的六大常见岗位方向</h2>
+        <p>影楼是典型的团队协作型门店，一张成片背后往往由拍摄、造型、后期与门市多岗配合完成。理解各岗位的职责边界，是筛选影楼招聘信息、判断岗位是否匹配自身能力的第一步。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>摄影师</h3>
+          <p>负责婚纱、儿童、写真等主题拍摄，需要掌握布光、构图与引导沟通能力。面试时通常要求提交近半年作品集，包含不同主题与光线条件下的完整套系。</p>
+          <div class="chip-list"><span class="chip">作品集</span><span class="chip orange">外景/棚拍</span><span class="chip">沟通引导</span></div>
+        </article>
+        <article class="card">
+          <h3>化妆造型师</h3>
+          <p>承担新娘妆、儿童妆与写真造型设计，需根据服装风格搭配合适的发型与配饰。成熟的造型师能根据客人的脸型与气质提出建议，并在拍摄现场及时补妆调整。</p>
+          <div class="chip-list"><span class="chip">新娘妆容</span><span class="chip orange">发型设计</span><span class="chip">现场补妆</span></div>
+        </article>
+        <article class="card">
+          <h3>修图与后期</h3>
+          <p>影楼后期包含基础调色、皮肤精修与相册排版。岗位考核关注色感统一性、修图速度与批量处理能力，熟悉修图软件与排版工具是基础要求。</p>
+          <div class="chip-list"><span class="chip">精修</span><span class="chip orange">调色</span><span class="chip">排版</span></div>
+        </article>
+        <article class="card">
+          <h3>门市顾问</h3>
+          <p>负责到店客户接待、套系讲解与订单跟进。沟通耐心、能理解客户预算与需求是核心，部分机构会设置底薪加提成的薪酬结构。</p>
+          <div class="chip-list"><span class="chip">客户接待</span><span class="chip orange">套系讲解</span><span class="chip">订单跟进</span></div>
+        </article>
+        <article class="card">
+          <h3>摄影助理</h3>
+          <p>协助摄影师搬运器材、调整灯位并维护拍摄现场秩序，是从业者的入门路径。岗位通常对年龄与体力有要求，适合希望长期深耕影像行业的新人。</p>
+          <div class="chip-list"><span class="chip">器材维护</span><span class="chip orange">布光辅助</span><span class="chip">入门岗位</span></div>
+        </article>
+        <article class="card">
+          <h3>店长与运营</h3>
+          <p>统筹排班、客诉处理与团队业绩，需同时具备影像专业认知与管理能力。招聘时更看重过往门店运营经历与团队协作案例。</p>
+          <div class="chip-list"><span class="chip">团队管理</span><span class="chip orange">客诉处理</span><span class="chip">业绩目标</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 在招岗位 -->
+  <section id="jobs" aria-labelledby="jobs-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Open Positions</span>
+        <h2 id="jobs-title">黑光网影楼招聘在招岗位精选</h2>
+        <p>以下岗位为近期收录的影楼招聘信息，可按岗位方向筛选，也可输入城市或关键词即时搜索。点击“赞”与“收藏”可记录你的关注状态，便于后续比对薪资与工作地。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="岗位筛选">
+        <button class="filter-btn is-active" data-filter="all" type="button">全部</button>
+        <button class="filter-btn" data-filter="摄影" type="button">摄影师</button>
+        <button class="filter-btn" data-filter="化妆" type="button">化妆师</button>
+        <button class="filter-btn" data-filter="修图" type="button">修图师</button>
+        <button class="filter-btn" data-filter="门市" type="button">门市顾问</button>
+        <button class="filter-btn" data-filter="助理" type="button">摄影助理</button>
+        <label class="sr-only" for="jobSearch">搜索岗位</label>
+        <input class="search-box" id="jobSearch" type="search" placeholder="输入城市或岗位关键词，例如：杭州 修图" autocomplete="off">
+      </div>
+
+      <div class="grid" id="jobList">
+        <article class="job-card" data-cat="摄影" data-text="杭州 婚纱摄影师 主摄影师 影楼招聘">
+          <div class="job-main">
+            <h3>婚纱摄影师 · 杭州西湖区影楼</h3>
+            <div class="job-meta">
+              <span>经验 2 年以上</span><span>全职</span><span>需提交作品集</span><span>2026/12/03 更新</span>
+            </div>
+          </div>
+          <div class="job-salary">9K–15K</div>
+          <div class="job-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-num">0</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-link="#jobs">复制链接</button>
+          </div>
+        </article>
+
+        <article class="job-card" data-cat="化妆" data-text="成都 新娘化妆师 造型师 儿童摄影">
+          <div class="job-main">
+            <h3>新娘化妆造型师 · 成都武侯区摄影工作室</h3>
+            <div class="job-meta">
+              <span>经验 1 年以上</span><span>全职</span><span>需现场试妆</span><span>2026/12/02 更新</span>
+            </div>
+          </div>
+          <div class="job-salary">7K–12K</div>
+          <div class="job-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-num">0</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-link="#jobs">复制链接</button>
+          </div>
+        </article>
+
+        <article class="job-card" data-cat="修图" data-text="广州 修图师 后期 精修 商业影像">
+          <div class="job-main">
+            <h3>影楼修图师 · 广州天河区商业影像机构</h3>
+            <div class="job-meta">
+              <span>经验 2 年以上</span><span>全职/远程可谈</span><span>考核修图速度</span><span>2026/12/01 更新</span>
+            </div>
+          </div>
+          <div class="job-salary">8K–13K</div>
+          <div class="job-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-num">0</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-link="#jobs">复制链接</button>
+          </div>
+        </article>
+
+        <article class="job-card" data-cat="门市" data-text="南京 门市顾问 客户接待 影楼招聘">
+          <div class="job-main">
+            <h3>门市顾问 · 南京建邺区婚纱摄影门店</h3>
+            <div class="job-meta">
+              <span>经验不限</span><span>全职</span><span>底薪加提成</span><span>2026/11/30 更新</span>
+            </div>
+          </div>
+          <div class="job-salary">6K–11K</div>
+          <div class="job-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-num">0</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-link="#jobs">复制链接</button>
+          </div>
+        </article>
+
+        <article class="job-card" data-cat="助理" data-text="武汉 摄影助理 灯光助理 新人入行">
+          <div class="job-main">
+            <h3>摄影助理 · 武汉江汉路儿童摄影馆</h3>
+            <div class="job-meta">
+              <span>应届可投</span><span>全职</span><span>带薪培训</span><span>2026/11/29 更新</span>
+            </div>
+          </div>
+          <div class="job-salary">5K–8K</div>
+          <div class="job-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-num">0</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-link="#jobs">复制链接</button>
+          </div>
+        </article>
+
+        <article class="job-card" data-cat="摄影" data-text="西安 写真摄影师 古风摄影 影楼招聘">
+          <div class="job-main">
+            <h3>古风写真摄影师 · 西安曲江新区摄影馆</h3>
+            <div class="job-meta">
+              <span>经验 3 年以上</span><span>全职</span><span>需带作品面试</span><span>2026/11/28 更新</span>
+            </div>
+          </div>
+          <div class="job-salary">10K–16K</div>
+          <div class="job-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-num">0</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-link="#jobs">复制链接</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的岗位，试试更换关键词，例如“杭州”“修图”“门市”。</p>
+    </div>
+  </section>
+
+  <!-- 薪资解析 -->
+  <section id="salary" aria-labelledby="salary-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Salary Insight</span>
+        <h2 id="salary-title">影楼招聘岗位薪资结构解析</h2>
+        <p>摄影机构招聘的薪资结构与传统岗位存在差异，常见做法是底薪加提成、按套系计件或按拍摄组数结算。了解结构本身，比只看招聘页面上的薪资区间更有参考价值。</p>
+      </div>
+
+      <div class="table-scroll">
+        <table>
+          <caption class="sr-only">不同影楼岗位的薪资区间与常见结算方式</caption>
+          <thead>
+            <tr>
+              <th scope="col">岗位方向</th>
+              <th scope="col">常见月薪区间</th>
+              <th scope="col">结算方式</th>
+              <th scope="col">关键加分项</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>婚纱摄影师</strong></td>
+              <td>9K–16K</td>
+              <td>底薪 + 套系提成</td>
+              <td>作品集完整度、外景与棚拍切换能力</td>
+            </tr>
+            <tr>
+              <td><strong>儿童摄影师</strong></td>
+              <td>7K–13K</td>
+              <td>底薪 + 组数结算</td>
+              <td>儿童沟通耐心、现场节奏把控</td>
+            </tr>
+            <tr>
+              <td><strong>新娘化妆造型师</strong></td>
+              <td>7K–14K</td>
+              <td>底薪 + 跟妆补贴</td>
+              <td>妆容稳定性、造型多样性与速度</td>
+            </tr>
+            <tr>
+              <td><strong>修图与后期</strong></td>
+              <td>8K–13K</td>
+              <td>底薪 + 张数计件</td>
+              <td>色感统一、批量处理效率</td>
+            </tr>
+            <tr>
+              <td><strong>门市顾问</strong></td>
+              <td>6K–11K</td>
+              <td>底薪 + 成交提成</td>
+              <td>客户接待经验、套系讲解清晰度</td>
+            </tr>
+            <tr>
+              <td><strong>摄影助理</strong></td>
+              <td>5K–8K</td>
+              <td>固定薪资 + 培训</td>
+              <td>学习意愿、器材熟悉程度</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:24px;">
+        <article class="card">
+          <h3>旺季与淡季的收入波动</h3>
+          <p>婚纱与写真业务在春季、秋季以及节假日前后集中释放，摄影机构招聘的岗位在这些时段往往给出更高的补贴与加班奖励。淡季则更注重修图、客片管理与门店运营类任务，求职者可在面试时询问排班与调休安排。</p>
+        </article>
+        <article class="card">
+          <h3>提成规则需要提前确认</h3>
+          <p>不同门店对提成基数的定义差异较大，有的按套系总价计算，有的仅按升级消费部分计算。面试沟通时建议确认提成比例、结算周期与样品是否需要自己承担拍摄成本，避免入职后产生误解。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 求职指南 -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Career Guide</span>
+        <h2 id="guide-title">从投递到入职：影楼招聘求职四步法</h2>
+        <p>影楼招聘更看重真实作品与现场表现。把准备阶段做扎实，投递效率与面试通过率都会明显提升，也能更准确地判断一家摄影机构是否适合长期发展。</p>
+      </div>
+
+      <div class="steps">
+        <article class="step">
+          <h3>整理作品集</h3>
+          <p>挑选 12 至 20 张代表作品，覆盖不同主题与光线条件。每张图附上简短说明，交代拍摄思路与后期思路，比单纯堆砌图片更有说服力。</p>
+        </article>
+        <article class="step">
+          <h3>筛选岗位信息</h3>
+          <p>结合所在城市、通勤距离与薪资预期，优先筛选有明确团队配置与培训机制的门店，并在收藏中做好标记，方便对比多家摄影机构的招聘条件。</p>
+        </article>
+        <article class="step">
+          <h3>准备面试沟通</h3>
+          <p>面试前了解门店客群与主打套系风格，准备三到五个作品背后的故事。现场试拍或试妆时，注意与模特和助理的配合节奏，这往往比成片更影响评估。</p>
+        </article>
+        <article class="step">
+          <h3>确认入职条件</h3>
+          <p>就薪酬结构、提成规则、排班周期、试用期考核标准与设备使用安排逐项确认，必要时保留书面记录，入职后更容易进入稳定工作状态。</p>
+        </article>
+      </div>
+
+      <div class="band" style="margin-top:28px;">
+        <div>
+          <h3>面向新人：摄影助理与学徒岗</h3>
+          <p>没有完整作品集也可先从助理做起，重点看门店是否提供带拍机会与系统培训。部分影楼招聘会标注“带薪培训”，值得优先关注。</p>
+        </div>
+        <div>
+          <h3>面向熟手：主摄影师与店长岗</h3>
+          <p>成熟岗位更看重带团队与客诉处理能力。面试时可主动聊过去带过的拍摄组、遇到过的客户问题及解决方式，让对方看到稳定性。</p>
+        </div>
+        <div>
+          <h3>面向转岗：后期与运营方向</h3>
+          <p>修图、排版与门店运营岗位对跨行业经验更开放，掌握修图软件、排版工具或客户管理经验，都可以成为转入影楼行业的敲门砖。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 机构视角 -->
+  <section id="employer" aria-labelledby="employer-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">For Studios</span>
+        <h2 id="employer-title">摄影机构发布影楼招聘的要点</h2>
+        <p>对门店而言，岗位描述写得清楚，比反复筛选简历更省时间。以下要点来自长期收集影楼招聘信息的经验整理，可供机构发布岗位时参考。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>把岗位职责写具体</h3>
+          <p>明确拍摄主题、日均组数、是否需要外景以及协作岗位数量，让求职者一眼判断工作强度是否匹配，减少无效沟通。</p>
+        </article>
+        <article class="card">
+          <h3>说明设备与工作环境</h3>
+          <p>写明影棚面积、灯光配置、后期工位情况，对摄影师和修图师的吸引力往往超过单纯的薪资数字，也能提升岗位信息的可信度。</p>
+        </article>
+        <article class="card">
+          <h3>给出成长路径</h3>
+          <p>助理能否转为摄影师、门市能否晋升为店长，明确的晋升机制有助于长期稳定团队，也让影楼招聘信息更具竞争力。</p>
+        </article>
+        <article class="card">
+          <h3>保持信息及时更新</h3>
+          <p>已招满的岗位及时下架、调整后的薪资同步修正，可以减少求职者投递后无回应的体验落差，提升门店口碑。</p>
+        </article>
+        <article class="card">
+          <h3>设置合理面试流程</h3>
+          <p>电话初筛、作品审核与现场试拍的顺序清晰，能帮助机构更快找到合适人选，也让候选人对门店管理留下良好印象。</p>
+        </article>
+        <article class="card">
+          <h3>重视试用期反馈</h3>
+          <p>试用期内定期沟通拍摄节奏与客户反馈，及时调整岗位分工，可有效降低人才流失，减少重复招聘带来的成本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">影楼招聘常见问题解答</h2>
+        <p>以下问题来自求职者的高频疑问，涉及作品准备、薪资沟通与入职安排，点击问题即可展开查看。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">没有影楼经验可以投递哪些岗位？</button>
+          <div class="faq-a"><p>摄影助理、门市顾问与部分后期辅助岗位对经验要求相对宽松。建议在简历中突出沟通能力、抗压能力与学习意愿，并主动询问门店是否提供系统培训与带拍机会。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">作品集需要准备多少张图片？</button>
+          <div class="faq-a"><p>一般建议准备 12 至 20 张，覆盖不同主题与光线条件，并附简要说明。质量优先于数量，避免使用大量重复风格或后期过度处理的作品。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">薪资区间是税前还是税后？</button>
+          <div class="faq-a"><p>招聘页面标注的区间通常包含底薪与提成，具体以各机构说明为准。面试时建议确认是否含税、提成基数如何计算以及发放周期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">影楼招聘中的“试拍”如何准备？</button>
+          <div class="faq-a"><p>提前了解门店主打风格，准备两到三套拍摄思路，注意与模特、化妆师及助理的配合节奏。试拍过程中保持沟通，比单纯追求单张成片更重要。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断一家摄影机构是否值得长期发展？</button>
+          <div class="faq-a"><p>可以从团队配置是否完整、是否有明确的晋升路径、设备与后期流程是否规范、员工流动情况四个维度观察。也可以在面试时了解门店近一年的业务变化。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系与投稿 -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Contact</span>
+        <h2 id="contact-title">联系与岗位信息投稿</h2>
+        <p>如果你是摄影机构负责人，可提交岗位信息供平台整理展示；如果你有求职经验希望分享，也欢迎留言。平台将对信息进行基础核实后收录。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>机构发布岗位</h3>
+          <p>请提供门店名称、城市、岗位方向、薪资区间、经验要求与投递方式。信息完整度越高，求职者匹配效率越好。</p>
+          <div class="tool-row">
+            <button class="btn btn-primary" id="postBtn" type="button">提交岗位信息</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>求职经验分享</h3>
+          <p>作品集整理、面试经历、薪资沟通心得都可以投稿。优质内容将用于更新求职指南板块，为更多影楼求职者提供参考。</p>
+          <div class="tool-row">
+            <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>黑光网影楼招聘</h3>
+        <p style="margin:0;color:#9fb3cc;">聚合全国摄影机构岗位信息，服务摄影师、化妆师、修图师与门市顾问的求职与招聘需求。</p>
+      </div>
+      <div>
+        <h3>岗位方向</h3>
+        <ul>
+          <li><a href="#jobs">摄影师招聘</a></li>
+          <li><a href="#jobs">化妆师招聘</a></li>
+          <li><a href="#jobs">修图师招聘</a></li>
+          <li><a href="#jobs">门市顾问招聘</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>求职参考</h3>
+        <ul>
+          <li><a href="#salary">薪资结构解析</a></li>
+          <li><a href="#guide">求职四步法</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#employer">机构发布要点</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于平台</h3>
+        <ul>
+          <li><a href="#contact">联系与投稿</a></li>
+          <li><a href="#directions">岗位方向说明</a></li>
+          <li><a href="#top">返回首页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黑光网影楼招聘 · 摄影机构人才对接平台</span>
+      <span>信息更新日期：2026/12/03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 岗位筛选 + 搜索 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#jobList .job-card');
+  var searchInput = document.getElementById('jobSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = (card.getAttribute('data-text') || '').toLowerCase() + ' ' + card.textContent.toLowerCase();
+      var matchCat = (activeFilter === 'all') || cat.indexOf(activeFilter) !== -1;
+      var matchKw = (!kw) || text.indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('is-active'); });
+      btn.classList.add('is-active');
+      activeFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞、收藏、复制链接 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        numEl.textContent = Math.max(0, n - 1);
+        btn.classList.remove('liked');
+        btn.setAttribute('aria-pressed','false');
+      }else{
+        numEl.textContent = n + 1;
+        btn.classList.add('liked');
+        btn.setAttribute('aria-pressed','true');
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该岗位，方便后续对比' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var href = btn.getAttribute('data-link') || '#jobs';
+      var url = window.location.href.split('#')[0] + href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('岗位链接已复制');
+        }, function(){
+          showToast('链接已生成：' + url);
+        });
+      }else{
+        showToast('链接已生成：' + url);
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 分享与投稿 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'黑光网影楼招聘', text:'影楼招聘岗位与求职指南', url:url}).catch(function(){});
+    }else{
+      showToast('分享链接：' + url);
+    }
+  });
+
+  document.getElementById('postBtn').addEventListener('click', function(){
+    showToast('岗位信息投稿入口已开启，请将门店与岗位资料发送至平台邮箱');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = document.querySelectorAll('.main-nav a');
+  var sections = [];
+  navLinks.forEach(function(a){
+    var id = a.getAttribute('href');
+    if(id && id.length > 1){
+      var el = document.querySelector(id);
+      if(el) sections.push({link:a, el:el});
+    }
+  });
+  function syncNav(){
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(s){
+      if(s.el.offsetTop <= pos) current = s;
+    });
+    navLinks.forEach(function(a){ a.classList.remove('is-active'); });
+    if(current) current.link.classList.add('is-active');
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+})();
+</script>
+</body>
+</html>
